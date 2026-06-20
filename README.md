@@ -1,2 +1,2 @@
 # AJ
-My First Repository &lt;br> Aarav Jain
+My First Repository <br> Aarav Jain
